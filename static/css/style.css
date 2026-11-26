@@ -1,9 +1,9 @@
 @font-face {
-    font-family: 'IRANYekanX-bold';
-    src: url(../font/IRANYekanX-Bold.woff) format("woff");
+    font-family: 'Vazirmatn';
+    src: url(../font/Vazirmatn-Black.ttf);
 }
 *{
-    font-family: 'IRANYekanX-bold';
+    font-family: 'Vazirmatn';
     margin: auto;
     padding: 0;
     text-align: center;
